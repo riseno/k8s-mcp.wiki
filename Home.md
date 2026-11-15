@@ -3,6 +3,7 @@
 Safe, read-only-by-default MCP server for troubleshooting any Kubernetes cluster. Start with the [README](https://github.com/riseno/k8s-mcp/blob/main/README.md).
 
 - [Install](install)
+- [In-cluster endpoint (Helm)](in-cluster)
 - [MCP clients](clients)
 - [Tools](tools)
 - [Output format](output)

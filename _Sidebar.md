@@ -1,6 +1,7 @@
 **[Home](Home)**
 
 - [Install](install)
+- [In-cluster endpoint (Helm)](in-cluster)
 - [MCP clients](clients)
 - [Tools](tools)
 - [Output format](output)

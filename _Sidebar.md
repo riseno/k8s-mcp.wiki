@@ -16,3 +16,5 @@
   - [0005 kind matrix and dist profile](0005-kind-matrix-and-dist-profile)
   - [0006 Provider enum dispatch](0006-provider-enum-dispatch)
   - [0007 AWS SDK on ring](0007-aws-sdk-on-ring)
+  - [0008 find_problems: Services and PVCs in v0.2](0008-find-problems-services-pvcs-in-v0.2)
+  - [0009 Mask Secret values in logs](0009-scrub-secret-values-from-logs)

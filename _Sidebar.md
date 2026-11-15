@@ -15,3 +15,4 @@
   - [0004 Deferred cache and provider crates](0004-defer-list-cache-and-provider-crates)
   - [0005 kind matrix and dist profile](0005-kind-matrix-and-dist-profile)
   - [0006 Provider enum dispatch](0006-provider-enum-dispatch)
+  - [0007 AWS SDK on ring](0007-aws-sdk-on-ring)

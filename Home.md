@@ -16,3 +16,4 @@ Safe, read-only-by-default MCP server for troubleshooting any Kubernetes cluster
   - [0003 YAML and time crates](0003-yaml-and-time-crates)
   - [0004 Deferred cache and provider crates](0004-defer-list-cache-and-provider-crates)
   - [0005 kind matrix and dist profile](0005-kind-matrix-and-dist-profile)
+  - [0006 Provider enum dispatch](0006-provider-enum-dispatch)

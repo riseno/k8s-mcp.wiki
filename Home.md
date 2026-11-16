@@ -5,6 +5,7 @@ Safe, read-only-by-default MCP server for troubleshooting any Kubernetes cluster
 - [Install](install)
 - [In-cluster endpoint (Helm)](in-cluster)
 - [Amazon EKS provider](providers/eks.md)
+- [Google Kubernetes Engine provider](providers/gke.md)
 - [MCP clients](clients)
 - [Tools](tools)
 - [Output format](output)
@@ -24,3 +25,4 @@ Safe, read-only-by-default MCP server for troubleshooting any Kubernetes cluster
   - [0009 Mask Secret values in logs](0009-scrub-secret-values-from-logs)
   - [0010 Provider detection in core](0010-provider-detection-in-core)
   - [0011 Upgrade readiness signals](0011-upgrade-readiness-signals)
+  - [0012 Google Cloud SDK on ring](0012-google-cloud-sdk-on-ring)

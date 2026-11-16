@@ -2,6 +2,7 @@
 
 - [Install](install)
 - [In-cluster endpoint (Helm)](in-cluster)
+- [Amazon EKS provider](providers/eks.md)
 - [MCP clients](clients)
 - [Tools](tools)
 - [Output format](output)

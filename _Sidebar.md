@@ -21,3 +21,4 @@
   - [0008 find_problems: Services and PVCs in v0.2](0008-find-problems-services-pvcs-in-v0.2)
   - [0009 Mask Secret values in logs](0009-scrub-secret-values-from-logs)
   - [0010 Provider detection in core](0010-provider-detection-in-core)
+  - [0011 Upgrade readiness signals](0011-upgrade-readiness-signals)

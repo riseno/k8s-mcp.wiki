@@ -21,3 +21,4 @@ Safe, read-only-by-default MCP server for troubleshooting any Kubernetes cluster
   - [0007 AWS SDK on ring](0007-aws-sdk-on-ring)
   - [0008 find_problems: Services and PVCs in v0.2](0008-find-problems-services-pvcs-in-v0.2)
   - [0009 Mask Secret values in logs](0009-scrub-secret-values-from-logs)
+  - [0010 Provider detection in core](0010-provider-detection-in-core)

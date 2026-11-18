@@ -7,6 +7,7 @@
 - [Azure Kubernetes Service provider](providers/aks.md)
 - [MCP clients](clients)
 - [Tools](tools)
+- [Write tools](writes)
 - [Output format](output)
 - [Detection rules](rules)
 - [Security and threat model](security)
@@ -26,3 +27,5 @@
   - [0011 Upgrade readiness signals](0011-upgrade-readiness-signals)
   - [0012 Google Cloud SDK on ring](0012-google-cloud-sdk-on-ring)
   - [0013 Azure through ARM REST on ring](0013-azure-arm-rest-on-ring)
+  - [0014 Exec plugins run by k8s-mcp](0014-run-exec-plugins-in-k8s-mcp)
+  - [0015 Confirm tokens](0015-confirm-tokens)

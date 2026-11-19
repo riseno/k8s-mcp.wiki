@@ -8,6 +8,7 @@
 - [MCP clients](clients)
 - [Tools](tools)
 - [Write tools](writes)
+- [Stability and deprecation](stability)
 - [Output format](output)
 - [Detection rules](rules)
 - [Security and threat model](security)
